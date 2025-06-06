@@ -1,0 +1,5790 @@
+[
+  {
+    "threat-actor": "Earth Kasha",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT12",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "BlueAlpha",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1083",
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Carbanak",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "UNC2452",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT12",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Ajax Security Team",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1218.011",
+        "T1112"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1018",
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT38",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT37",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "PLUTONIUM",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT31",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Silent Chollima",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Aquatic Panda",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT18",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT24",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1070.004",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Evasive Panda",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1070.004",
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT29",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT30",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Sandworm",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1070.004",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "HAFNIUM",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Charming Kitten",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Fancy Bear",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1083",
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Earth Kasha",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Ajax Security Team",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "LockBit",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "BlackCat",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT19",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1014",
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT10",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1014",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "StormBamboo",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT21",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT35",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT21",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Aquatic Panda",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT37",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1027",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Stone Panda",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT21",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "DarkHalo",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "UNC2452",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1055.002",
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "FIN11",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1055.002",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "BlueAlpha",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1016",
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "OilRig",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Bronze Highland",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT34",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT22",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Turla",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT3",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1082",
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Andariel",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1135",
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Andariel",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT21",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT10",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1070.004",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Gallium",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1057",
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Agrius",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Earth Estries",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1087.001",
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Venomous Bear",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Bronze Highland",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "BlueAlpha",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1055.002",
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1033",
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT29",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT16",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1014",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1018",
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Agrius",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1033",
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Energetic Bear",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Daggerfly",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT16",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1014",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Agrius",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1027",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Dragonfly",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Stone Panda",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1027",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT22",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "MuddyWater",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1218.011",
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "BlueAlpha",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Earth Kasha",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1016",
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "LockBit",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Lazarus",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Bluenoroff",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1057",
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT16",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1218.011",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "TA455",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT35",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT30",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1014",
+        "T1112"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT35",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1112",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Stone Panda",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1016",
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT31",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Berserk Bear",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "StormBamboo",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Venomous Bear",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT3",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Berserk Bear",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1057",
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "UNC2452",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "FIN7",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "OilRig",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1070.004",
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "BlackCat",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1112",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT19",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT30",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1218.011",
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "BlackCat",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "NOBELIUM",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT1",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Berserk Bear",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT24",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "FIN11",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Volt Typhoon",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1087.001",
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Carbanak",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT35",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Onyx Sleet",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT37",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1016",
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "BlueAlpha",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1018",
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT39",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1218.011",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1083",
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Gallium",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1016",
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT24",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "FIN11",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "TA455",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1135",
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Hidden Cobra",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1018",
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT31",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Earth Kasha",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Silent Chollima",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Earth Kasha",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Energetic Bear",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT10",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1112",
+        "T1014"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Earth Estries",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1057",
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "FIN8",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1057",
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "LockBit",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "FIN8",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Bluenoroff",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Phosphorus",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1055.002",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "OilRig",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1112",
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1033",
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Jumpy Pisces",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "LockBit",
+    "killchain": {
+      "initial-access": [
+        "T1200"
+      ],
+      "execution": [
+        "T1047"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1135",
+        "T1082"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT37",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT35",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1055.002",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1018",
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Turla",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "RomCom",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1014"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1016",
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Bronze Highland",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1112",
+        "T1014"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT30",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Hidden Cobra",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1059.006"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Fancy Bear",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1039"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT31",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1014",
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1486"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT29",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.002",
+        "T1112"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "FIN7",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1574.001"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1027"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1018",
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "ALLANITE",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Hidden Cobra",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1055.001",
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "FIN11",
+    "killchain": {
+      "initial-access": [
+        "T1133"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1003.001"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT23",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Charming Kitten",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1018"
+      ],
+      "lateral-movement": [
+        "T1021.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT28",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1027"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1033",
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1074.001"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Hidden Cobra",
+    "killchain": {
+      "initial-access": [
+        "T1195.002"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1053.005"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1018",
+        "T1083",
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1498"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Agrius",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1204.002"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1033",
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1090.001"
+      ],
+      "exfiltration": [
+        "T1029"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Emennet Pasargad",
+    "killchain": {
+      "initial-access": [
+        "T1195.001"
+      ],
+      "execution": [
+        "T1059.003"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1135"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1105"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT3",
+    "killchain": {
+      "initial-access": [
+        "T1659"
+      ],
+      "execution": [
+        "T1053.005"
+      ],
+      "persistence": [
+        "T1505.003"
+      ],
+      "defense-evasion": [
+        "T1036.005"
+      ],
+      "credential-access": [
+        "T1110.001"
+      ],
+      "discovery": [
+        "T1018",
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "APT24",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1036.005",
+        "T1055.001"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1021.001"
+      ],
+      "collection": [
+        "T1025"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Energetic Bear",
+    "killchain": {
+      "initial-access": [
+        "T1195.003"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1574.002"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1033"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1071.004"
+      ],
+      "exfiltration": [
+        "T1567.002"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Carbanak",
+    "killchain": {
+      "initial-access": [
+        "T1199"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1098.001"
+      ],
+      "defense-evasion": [
+        "T1218.011"
+      ],
+      "credential-access": [
+        "T1555.003"
+      ],
+      "discovery": [
+        "T1016"
+      ],
+      "lateral-movement": [
+        "T1550.002"
+      ],
+      "collection": [
+        "T1560.001"
+      ],
+      "command-and-control": [
+        "T1071.001"
+      ],
+      "exfiltration": [
+        "T1048.003"
+      ],
+      "impact": [
+        "T1491.001"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Conti",
+    "killchain": {
+      "initial-access": [
+        "T1190"
+      ],
+      "execution": [
+        "T1059.007"
+      ],
+      "persistence": [
+        "T1547.001"
+      ],
+      "defense-evasion": [
+        "T1014",
+        "T1055.002"
+      ],
+      "credential-access": [
+        "T1003.003"
+      ],
+      "discovery": [
+        "T1057"
+      ],
+      "lateral-movement": [
+        "T1210"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1529"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Bronze Highland",
+    "killchain": {
+      "initial-access": [
+        "T1091"
+      ],
+      "execution": [
+        "T1059.001"
+      ],
+      "persistence": [
+        "T1543.003"
+      ],
+      "defense-evasion": [
+        "T1112"
+      ],
+      "credential-access": [
+        "T1552.001"
+      ],
+      "discovery": [
+        "T1083"
+      ],
+      "lateral-movement": [
+        "T1563.002"
+      ],
+      "collection": [
+        "T1005"
+      ],
+      "command-and-control": [
+        "T1573.001"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1490"
+      ]
+    }
+  },
+  {
+    "threat-actor": "Charming Kitten",
+    "killchain": {
+      "initial-access": [
+        "T1189"
+      ],
+      "execution": [
+        "T1059.005"
+      ],
+      "persistence": [
+        "T1136.001"
+      ],
+      "defense-evasion": [
+        "T1070.004"
+      ],
+      "credential-access": [
+        "T1003.002"
+      ],
+      "discovery": [
+        "T1087.001"
+      ],
+      "lateral-movement": [
+        "T1021.003"
+      ],
+      "collection": [
+        "T1113"
+      ],
+      "command-and-control": [
+        "T1572"
+      ],
+      "exfiltration": [
+        "T1041"
+      ],
+      "impact": [
+        "T1485"
+      ]
+    }
+  }
+]
