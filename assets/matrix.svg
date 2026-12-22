@@ -1,0 +1,783 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="715" height="789" viewBox="0 0 715 789" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="715" height="789" rx="14" fill="#ffffff"/>
+<text x="24" y="34" font-size="17" font-weight="700" fill="#1b2b2a">Techniques per tactic, top 25 actors by breadth</text>
+<text x="24" y="54" font-size="12" fill="#5b6b6a">Darker means more ATT&amp;CK techniques attributed in that tactic.</text>
+<text x="211.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 211.0 150)">reconnaissance</text>
+<text x="244.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 244.0 150)">resource-development</text>
+<text x="277.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 277.0 150)">initial-access</text>
+<text x="310.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 310.0 150)">execution</text>
+<text x="343.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 343.0 150)">persistence</text>
+<text x="376.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 376.0 150)">privilege-escalation</text>
+<text x="409.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 409.0 150)">stealth</text>
+<text x="442.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 442.0 150)">defense-impairment</text>
+<text x="475.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 475.0 150)">credential-access</text>
+<text x="508.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 508.0 150)">discovery</text>
+<text x="541.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 541.0 150)">lateral-movement</text>
+<text x="574.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 574.0 150)">collection</text>
+<text x="607.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 607.0 150)">command-and-control</text>
+<text x="640.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 640.0 150)">exfiltration</text>
+<text x="673.0" y="150" font-size="12" fill="#1b2b2a" text-anchor="start" transform="rotate(-45 673.0 150)">impact</text>
+<text x="186" y="172" font-size="12" fill="#1b2b2a" text-anchor="end">Lazarus Group</text>
+<rect x="196" y="158" width="30" height="20" rx="4" fill="#cfe8e6"><title>Lazarus Group – reconnaissance: 4</title></rect>
+<text x="211.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="229" y="158" width="30" height="20" rx="4" fill="#66b8b2"><title>Lazarus Group – resource-development: 14</title></rect>
+<text x="244.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">14</text>
+<rect x="262" y="158" width="30" height="20" rx="4" fill="#9fd3cf"><title>Lazarus Group – initial-access: 9</title></rect>
+<text x="277.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="295" y="158" width="30" height="20" rx="4" fill="#66b8b2"><title>Lazarus Group – execution: 19</title></rect>
+<text x="310.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">19</text>
+<rect x="328" y="158" width="30" height="20" rx="4" fill="#66b8b2"><title>Lazarus Group – persistence: 16</title></rect>
+<text x="343.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">16</text>
+<rect x="361" y="158" width="30" height="20" rx="4" fill="#66b8b2"><title>Lazarus Group – privilege-escalation: 19</title></rect>
+<text x="376.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">19</text>
+<rect x="394" y="158" width="30" height="20" rx="4" fill="#0a4f4b"><title>Lazarus Group – stealth: 42</title></rect>
+<text x="409.0" y="172" font-size="10" fill="#ffffff" text-anchor="middle">42</text>
+<rect x="427" y="158" width="30" height="20" rx="4" fill="#9fd3cf"><title>Lazarus Group – defense-impairment: 11</title></rect>
+<text x="442.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="460" y="158" width="30" height="20" rx="4" fill="#9fd3cf"><title>Lazarus Group – credential-access: 11</title></rect>
+<text x="475.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="493" y="158" width="30" height="20" rx="4" fill="#66b8b2"><title>Lazarus Group – discovery: 15</title></rect>
+<text x="508.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">15</text>
+<rect x="526" y="158" width="30" height="20" rx="4" fill="#cfe8e6"><title>Lazarus Group – lateral-movement: 3</title></rect>
+<text x="541.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="559" y="158" width="30" height="20" rx="4" fill="#9fd3cf"><title>Lazarus Group – collection: 12</title></rect>
+<text x="574.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="592" y="158" width="30" height="20" rx="4" fill="#9fd3cf"><title>Lazarus Group – command-and-control: 11</title></rect>
+<text x="607.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="625" y="158" width="30" height="20" rx="4" fill="#cfe8e6"><title>Lazarus Group – exfiltration: 4</title></rect>
+<text x="640.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="658" y="158" width="30" height="20" rx="4" fill="#9fd3cf"><title>Lazarus Group – impact: 11</title></rect>
+<text x="673.0" y="172" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<text x="186" y="195" font-size="12" fill="#1b2b2a" text-anchor="end">safepay</text>
+<rect x="196" y="181" width="30" height="20" rx="4" fill="#cfe8e6"><title>safepay – reconnaissance: 4</title></rect>
+<text x="211.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="229" y="181" width="30" height="20" rx="4" fill="#66b8b2"><title>safepay – resource-development: 14</title></rect>
+<text x="244.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">14</text>
+<rect x="262" y="181" width="30" height="20" rx="4" fill="#9fd3cf"><title>safepay – initial-access: 7</title></rect>
+<text x="277.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="295" y="181" width="30" height="20" rx="4" fill="#9fd3cf"><title>safepay – execution: 11</title></rect>
+<text x="310.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="328" y="181" width="30" height="20" rx="4" fill="#9fd3cf"><title>safepay – persistence: 9</title></rect>
+<text x="343.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="361" y="181" width="30" height="20" rx="4" fill="#cfe8e6"><title>safepay – privilege-escalation: 3</title></rect>
+<text x="376.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="394" y="181" width="30" height="20" rx="4" fill="#0a4f4b"><title>safepay – stealth: 38</title></rect>
+<text x="409.0" y="195" font-size="10" fill="#ffffff" text-anchor="middle">38</text>
+<rect x="427" y="181" width="30" height="20" rx="4" fill="#9fd3cf"><title>safepay – defense-impairment: 5</title></rect>
+<text x="442.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="460" y="181" width="30" height="20" rx="4" fill="#9fd3cf"><title>safepay – credential-access: 7</title></rect>
+<text x="475.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="493" y="181" width="30" height="20" rx="4" fill="#66b8b2"><title>safepay – discovery: 15</title></rect>
+<text x="508.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">15</text>
+<rect x="526" y="181" width="30" height="20" rx="4" fill="#9fd3cf"><title>safepay – lateral-movement: 6</title></rect>
+<text x="541.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="559" y="181" width="30" height="20" rx="4" fill="#9fd3cf"><title>safepay – collection: 6</title></rect>
+<text x="574.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="592" y="181" width="30" height="20" rx="4" fill="#66b8b2"><title>safepay – command-and-control: 16</title></rect>
+<text x="607.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">16</text>
+<rect x="625" y="181" width="30" height="20" rx="4" fill="#cfe8e6"><title>safepay – exfiltration: 4</title></rect>
+<text x="640.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="658" y="181" width="30" height="20" rx="4" fill="#9fd3cf"><title>safepay – impact: 8</title></rect>
+<text x="673.0" y="195" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<text x="186" y="218" font-size="12" fill="#1b2b2a" text-anchor="end">Kimsuky</text>
+<rect x="196" y="204" width="30" height="20" rx="4" fill="#9fd3cf"><title>Kimsuky – reconnaissance: 10</title></rect>
+<text x="211.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="229" y="204" width="30" height="20" rx="4" fill="#66b8b2"><title>Kimsuky – resource-development: 15</title></rect>
+<text x="244.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">15</text>
+<rect x="262" y="204" width="30" height="20" rx="4" fill="#9fd3cf"><title>Kimsuky – initial-access: 6</title></rect>
+<text x="277.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="295" y="204" width="30" height="20" rx="4" fill="#9fd3cf"><title>Kimsuky – execution: 11</title></rect>
+<text x="310.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="328" y="204" width="30" height="20" rx="4" fill="#9fd3cf"><title>Kimsuky – persistence: 12</title></rect>
+<text x="343.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="361" y="204" width="30" height="20" rx="4" fill="#9fd3cf"><title>Kimsuky – privilege-escalation: 9</title></rect>
+<text x="376.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="394" y="204" width="30" height="20" rx="4" fill="#0f6e69"><title>Kimsuky – stealth: 31</title></rect>
+<text x="409.0" y="218" font-size="10" fill="#ffffff" text-anchor="middle">31</text>
+<rect x="427" y="204" width="30" height="20" rx="4" fill="#cfe8e6"><title>Kimsuky – defense-impairment: 4</title></rect>
+<text x="442.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="460" y="204" width="30" height="20" rx="4" fill="#9fd3cf"><title>Kimsuky – credential-access: 10</title></rect>
+<text x="475.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="493" y="204" width="30" height="20" rx="4" fill="#66b8b2"><title>Kimsuky – discovery: 13</title></rect>
+<text x="508.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="526" y="204" width="30" height="20" rx="4" fill="#cfe8e6"><title>Kimsuky – lateral-movement: 3</title></rect>
+<text x="541.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="559" y="204" width="30" height="20" rx="4" fill="#9fd3cf"><title>Kimsuky – collection: 12</title></rect>
+<text x="574.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="592" y="204" width="30" height="20" rx="4" fill="#9fd3cf"><title>Kimsuky – command-and-control: 10</title></rect>
+<text x="607.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="625" y="204" width="30" height="20" rx="4" fill="#cfe8e6"><title>Kimsuky – exfiltration: 3</title></rect>
+<text x="640.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="658" y="204" width="30" height="20" rx="4" fill="#cfe8e6"><title>Kimsuky – impact: 2</title></rect>
+<text x="673.0" y="218" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<text x="186" y="241" font-size="12" fill="#1b2b2a" text-anchor="end">sicarii</text>
+<rect x="196" y="227" width="30" height="20" rx="4" fill="#cfe8e6"><title>sicarii – reconnaissance: 4</title></rect>
+<text x="211.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="229" y="227" width="30" height="20" rx="4" fill="#66b8b2"><title>sicarii – resource-development: 14</title></rect>
+<text x="244.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">14</text>
+<rect x="262" y="227" width="30" height="20" rx="4" fill="#9fd3cf"><title>sicarii – initial-access: 7</title></rect>
+<text x="277.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="295" y="227" width="30" height="20" rx="4" fill="#9fd3cf"><title>sicarii – execution: 12</title></rect>
+<text x="310.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="328" y="227" width="30" height="20" rx="4" fill="#9fd3cf"><title>sicarii – persistence: 7</title></rect>
+<text x="343.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="361" y="227" width="30" height="20" rx="4" fill="#9fd3cf"><title>sicarii – privilege-escalation: 5</title></rect>
+<text x="376.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="394" y="227" width="30" height="20" rx="4" fill="#0f6e69"><title>sicarii – stealth: 30</title></rect>
+<text x="409.0" y="241" font-size="10" fill="#ffffff" text-anchor="middle">30</text>
+<rect x="427" y="227" width="30" height="20" rx="4" fill="#cfe8e6"><title>sicarii – defense-impairment: 4</title></rect>
+<text x="442.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="460" y="227" width="30" height="20" rx="4" fill="#9fd3cf"><title>sicarii – credential-access: 8</title></rect>
+<text x="475.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="493" y="227" width="30" height="20" rx="4" fill="#66b8b2"><title>sicarii – discovery: 17</title></rect>
+<text x="508.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">17</text>
+<rect x="526" y="227" width="30" height="20" rx="4" fill="#cfe8e6"><title>sicarii – lateral-movement: 4</title></rect>
+<text x="541.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="559" y="227" width="30" height="20" rx="4" fill="#9fd3cf"><title>sicarii – collection: 8</title></rect>
+<text x="574.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="592" y="227" width="30" height="20" rx="4" fill="#66b8b2"><title>sicarii – command-and-control: 13</title></rect>
+<text x="607.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="625" y="227" width="30" height="20" rx="4" fill="#cfe8e6"><title>sicarii – exfiltration: 3</title></rect>
+<text x="640.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="658" y="227" width="30" height="20" rx="4" fill="#9fd3cf"><title>sicarii – impact: 9</title></rect>
+<text x="673.0" y="241" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<text x="186" y="264" font-size="12" fill="#1b2b2a" text-anchor="end">APT28</text>
+<rect x="196" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – reconnaissance: 6</title></rect>
+<text x="211.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="229" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – resource-development: 7</title></rect>
+<text x="244.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="262" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – initial-access: 9</title></rect>
+<text x="277.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="295" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – execution: 6</title></rect>
+<text x="310.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="328" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – persistence: 10</title></rect>
+<text x="343.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="361" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – privilege-escalation: 8</title></rect>
+<text x="376.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="394" y="250" width="30" height="20" rx="4" fill="#66b8b2"><title>APT28 – stealth: 17</title></rect>
+<text x="409.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">17</text>
+<rect x="427" y="250" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT28 – defense-impairment: 1</title></rect>
+<text x="442.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="460" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – credential-access: 10</title></rect>
+<text x="475.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="493" y="250" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT28 – discovery: 4</title></rect>
+<text x="508.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="526" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – lateral-movement: 5</title></rect>
+<text x="541.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="559" y="250" width="30" height="20" rx="4" fill="#66b8b2"><title>APT28 – collection: 14</title></rect>
+<text x="574.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">14</text>
+<rect x="592" y="250" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT28 – command-and-control: 9</title></rect>
+<text x="607.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="625" y="250" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT28 – exfiltration: 3</title></rect>
+<text x="640.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="658" y="250" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT28 – impact: 1</title></rect>
+<text x="673.0" y="264" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<text x="186" y="287" font-size="12" fill="#1b2b2a" text-anchor="end">MUSTANG PANDA</text>
+<rect x="196" y="273" width="30" height="20" rx="4" fill="#cfe8e6"><title>MUSTANG PANDA – reconnaissance: 2</title></rect>
+<text x="211.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="229" y="273" width="30" height="20" rx="4" fill="#66b8b2"><title>MUSTANG PANDA – resource-development: 13</title></rect>
+<text x="244.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="262" y="273" width="30" height="20" rx="4" fill="#cfe8e6"><title>MUSTANG PANDA – initial-access: 3</title></rect>
+<text x="277.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="295" y="273" width="30" height="20" rx="4" fill="#66b8b2"><title>MUSTANG PANDA – execution: 15</title></rect>
+<text x="310.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">15</text>
+<rect x="328" y="273" width="30" height="20" rx="4" fill="#9fd3cf"><title>MUSTANG PANDA – persistence: 7</title></rect>
+<text x="343.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="361" y="273" width="30" height="20" rx="4" fill="#cfe8e6"><title>MUSTANG PANDA – privilege-escalation: 3</title></rect>
+<text x="376.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="394" y="273" width="30" height="20" rx="4" fill="#66b8b2"><title>MUSTANG PANDA – stealth: 19</title></rect>
+<text x="409.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">19</text>
+<rect x="427" y="273" width="30" height="20" rx="4" fill="#cfe8e6"><title>MUSTANG PANDA – defense-impairment: 2</title></rect>
+<text x="442.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="460" y="273" width="30" height="20" rx="4" fill="#9fd3cf"><title>MUSTANG PANDA – credential-access: 7</title></rect>
+<text x="475.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="493" y="273" width="30" height="20" rx="4" fill="#66b8b2"><title>MUSTANG PANDA – discovery: 13</title></rect>
+<text x="508.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="526" y="273" width="30" height="20" rx="4" fill="#cfe8e6"><title>MUSTANG PANDA – lateral-movement: 2</title></rect>
+<text x="541.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="273" width="30" height="20" rx="4" fill="#9fd3cf"><title>MUSTANG PANDA – collection: 8</title></rect>
+<text x="574.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="592" y="273" width="30" height="20" rx="4" fill="#9fd3cf"><title>MUSTANG PANDA – command-and-control: 10</title></rect>
+<text x="607.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="625" y="273" width="30" height="20" rx="4" fill="#9fd3cf"><title>MUSTANG PANDA – exfiltration: 5</title></rect>
+<text x="640.0" y="287" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="658" y="273" width="30" height="20" rx="4" fill="#eef6f6"><title>MUSTANG PANDA – impact: 0</title></rect>
+<text x="186" y="310" font-size="12" fill="#1b2b2a" text-anchor="end">APT41</text>
+<rect x="196" y="296" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT41 – reconnaissance: 3</title></rect>
+<text x="211.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="229" y="296" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT41 – resource-development: 1</title></rect>
+<text x="244.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="262" y="296" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT41 – initial-access: 5</title></rect>
+<text x="277.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="295" y="296" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT41 – execution: 10</title></rect>
+<text x="310.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="328" y="296" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT41 – persistence: 12</title></rect>
+<text x="343.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="361" y="296" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT41 – privilege-escalation: 9</title></rect>
+<text x="376.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="394" y="296" width="30" height="20" rx="4" fill="#66b8b2"><title>APT41 – stealth: 17</title></rect>
+<text x="409.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">17</text>
+<rect x="427" y="296" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT41 – defense-impairment: 6</title></rect>
+<text x="442.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="460" y="296" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT41 – credential-access: 7</title></rect>
+<text x="475.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="493" y="296" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT41 – discovery: 12</title></rect>
+<text x="508.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="526" y="296" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT41 – lateral-movement: 4</title></rect>
+<text x="541.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="559" y="296" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT41 – collection: 4</title></rect>
+<text x="574.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="592" y="296" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT41 – command-and-control: 9</title></rect>
+<text x="607.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="625" y="296" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT41 – exfiltration: 1</title></rect>
+<text x="640.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="296" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT41 – impact: 2</title></rect>
+<text x="673.0" y="310" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<text x="186" y="333" font-size="12" fill="#1b2b2a" text-anchor="end">APT35</text>
+<rect x="196" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – reconnaissance: 8</title></rect>
+<text x="211.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="229" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – resource-development: 7</title></rect>
+<text x="244.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="262" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – initial-access: 6</title></rect>
+<text x="277.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="295" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – execution: 7</title></rect>
+<text x="310.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="328" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – persistence: 9</title></rect>
+<text x="343.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="361" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – privilege-escalation: 6</title></rect>
+<text x="376.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="394" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – stealth: 11</title></rect>
+<text x="409.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="427" y="319" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT35 – defense-impairment: 4</title></rect>
+<text x="442.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="460" y="319" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT35 – credential-access: 2</title></rect>
+<text x="475.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="493" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – discovery: 12</title></rect>
+<text x="508.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="526" y="319" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT35 – lateral-movement: 2</title></rect>
+<text x="541.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – collection: 7</title></rect>
+<text x="574.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="592" y="319" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT35 – command-and-control: 8</title></rect>
+<text x="607.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="625" y="319" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT35 – exfiltration: 1</title></rect>
+<text x="640.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="319" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT35 – impact: 1</title></rect>
+<text x="673.0" y="333" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<text x="186" y="356" font-size="12" fill="#1b2b2a" text-anchor="end">OilRig</text>
+<rect x="196" y="342" width="30" height="20" rx="4" fill="#eef6f6"><title>OilRig – reconnaissance: 0</title></rect>
+<rect x="229" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – resource-development: 6</title></rect>
+<text x="244.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="262" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – initial-access: 7</title></rect>
+<text x="277.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="295" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – execution: 9</title></rect>
+<text x="310.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="328" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – persistence: 9</title></rect>
+<text x="343.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="361" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – privilege-escalation: 5</title></rect>
+<text x="376.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="394" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – stealth: 10</title></rect>
+<text x="409.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="427" y="342" width="30" height="20" rx="4" fill="#cfe8e6"><title>OilRig – defense-impairment: 4</title></rect>
+<text x="442.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="460" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – credential-access: 10</title></rect>
+<text x="475.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="493" y="342" width="30" height="20" rx="4" fill="#66b8b2"><title>OilRig – discovery: 15</title></rect>
+<text x="508.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">15</text>
+<rect x="526" y="342" width="30" height="20" rx="4" fill="#cfe8e6"><title>OilRig – lateral-movement: 2</title></rect>
+<text x="541.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – collection: 6</title></rect>
+<text x="574.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="592" y="342" width="30" height="20" rx="4" fill="#9fd3cf"><title>OilRig – command-and-control: 7</title></rect>
+<text x="607.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="625" y="342" width="30" height="20" rx="4" fill="#cfe8e6"><title>OilRig – exfiltration: 1</title></rect>
+<text x="640.0" y="356" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="342" width="30" height="20" rx="4" fill="#eef6f6"><title>OilRig – impact: 0</title></rect>
+<text x="186" y="379" font-size="12" fill="#1b2b2a" text-anchor="end">Sandworm Team</text>
+<rect x="196" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – reconnaissance: 9</title></rect>
+<text x="211.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="229" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – resource-development: 12</title></rect>
+<text x="244.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="262" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – initial-access: 9</title></rect>
+<text x="277.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="295" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – execution: 9</title></rect>
+<text x="310.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="328" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – persistence: 5</title></rect>
+<text x="343.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="361" y="365" width="30" height="20" rx="4" fill="#cfe8e6"><title>Sandworm Team – privilege-escalation: 3</title></rect>
+<text x="376.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="394" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – stealth: 9</title></rect>
+<text x="409.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="427" y="365" width="30" height="20" rx="4" fill="#eef6f6"><title>Sandworm Team – defense-impairment: 0</title></rect>
+<rect x="460" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – credential-access: 6</title></rect>
+<text x="475.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="493" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – discovery: 8</title></rect>
+<text x="508.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="526" y="365" width="30" height="20" rx="4" fill="#cfe8e6"><title>Sandworm Team – lateral-movement: 3</title></rect>
+<text x="541.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="559" y="365" width="30" height="20" rx="4" fill="#cfe8e6"><title>Sandworm Team – collection: 3</title></rect>
+<text x="574.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="592" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – command-and-control: 7</title></rect>
+<text x="607.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="625" y="365" width="30" height="20" rx="4" fill="#cfe8e6"><title>Sandworm Team – exfiltration: 1</title></rect>
+<text x="640.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="365" width="30" height="20" rx="4" fill="#9fd3cf"><title>Sandworm Team – impact: 7</title></rect>
+<text x="673.0" y="379" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<text x="186" y="402" font-size="12" fill="#1b2b2a" text-anchor="end">Volt Typhoon</text>
+<rect x="196" y="388" width="30" height="20" rx="4" fill="#9fd3cf"><title>Volt Typhoon – reconnaissance: 11</title></rect>
+<text x="211.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="229" y="388" width="30" height="20" rx="4" fill="#9fd3cf"><title>Volt Typhoon – resource-development: 7</title></rect>
+<text x="244.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="262" y="388" width="30" height="20" rx="4" fill="#cfe8e6"><title>Volt Typhoon – initial-access: 4</title></rect>
+<text x="277.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="295" y="388" width="30" height="20" rx="4" fill="#cfe8e6"><title>Volt Typhoon – execution: 4</title></rect>
+<text x="310.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="328" y="388" width="30" height="20" rx="4" fill="#9fd3cf"><title>Volt Typhoon – persistence: 5</title></rect>
+<text x="343.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="361" y="388" width="30" height="20" rx="4" fill="#cfe8e6"><title>Volt Typhoon – privilege-escalation: 3</title></rect>
+<text x="376.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="394" y="388" width="30" height="20" rx="4" fill="#9fd3cf"><title>Volt Typhoon – stealth: 11</title></rect>
+<text x="409.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="427" y="388" width="30" height="20" rx="4" fill="#cfe8e6"><title>Volt Typhoon – defense-impairment: 2</title></rect>
+<text x="442.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="460" y="388" width="30" height="20" rx="4" fill="#9fd3cf"><title>Volt Typhoon – credential-access: 7</title></rect>
+<text x="475.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="493" y="388" width="30" height="20" rx="4" fill="#2f9690"><title>Volt Typhoon – discovery: 24</title></rect>
+<text x="508.0" y="402" font-size="10" fill="#ffffff" text-anchor="middle">24</text>
+<rect x="526" y="388" width="30" height="20" rx="4" fill="#cfe8e6"><title>Volt Typhoon – lateral-movement: 2</title></rect>
+<text x="541.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="388" width="30" height="20" rx="4" fill="#9fd3cf"><title>Volt Typhoon – collection: 6</title></rect>
+<text x="574.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="592" y="388" width="30" height="20" rx="4" fill="#9fd3cf"><title>Volt Typhoon – command-and-control: 5</title></rect>
+<text x="607.0" y="402" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="625" y="388" width="30" height="20" rx="4" fill="#eef6f6"><title>Volt Typhoon – exfiltration: 0</title></rect>
+<rect x="658" y="388" width="30" height="20" rx="4" fill="#eef6f6"><title>Volt Typhoon – impact: 0</title></rect>
+<text x="186" y="425" font-size="12" fill="#1b2b2a" text-anchor="end">APT32</text>
+<rect x="196" y="411" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT32 – reconnaissance: 3</title></rect>
+<text x="211.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="229" y="411" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT32 – resource-development: 6</title></rect>
+<text x="244.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="262" y="411" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT32 – initial-access: 4</title></rect>
+<text x="277.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="295" y="411" width="30" height="20" rx="4" fill="#66b8b2"><title>APT32 – execution: 13</title></rect>
+<text x="310.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="328" y="411" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT32 – persistence: 7</title></rect>
+<text x="343.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="361" y="411" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT32 – privilege-escalation: 6</title></rect>
+<text x="376.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="394" y="411" width="30" height="20" rx="4" fill="#66b8b2"><title>APT32 – stealth: 20</title></rect>
+<text x="409.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">20</text>
+<rect x="427" y="411" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT32 – defense-impairment: 3</title></rect>
+<text x="442.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="460" y="411" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT32 – credential-access: 4</title></rect>
+<text x="475.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="493" y="411" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT32 – discovery: 10</title></rect>
+<text x="508.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="526" y="411" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT32 – lateral-movement: 5</title></rect>
+<text x="541.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="559" y="411" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT32 – collection: 2</title></rect>
+<text x="574.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="592" y="411" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT32 – command-and-control: 5</title></rect>
+<text x="607.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="625" y="411" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT32 – exfiltration: 2</title></rect>
+<text x="640.0" y="425" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="658" y="411" width="30" height="20" rx="4" fill="#eef6f6"><title>APT32 – impact: 0</title></rect>
+<text x="186" y="448" font-size="12" fill="#1b2b2a" text-anchor="end">APT29</text>
+<rect x="196" y="434" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT29 – reconnaissance: 1</title></rect>
+<text x="211.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="229" y="434" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT29 – resource-development: 6</title></rect>
+<text x="244.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="262" y="434" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT29 – initial-access: 9</title></rect>
+<text x="277.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="295" y="434" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT29 – execution: 9</title></rect>
+<text x="310.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="328" y="434" width="30" height="20" rx="4" fill="#66b8b2"><title>APT29 – persistence: 15</title></rect>
+<text x="343.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">15</text>
+<rect x="361" y="434" width="30" height="20" rx="4" fill="#66b8b2"><title>APT29 – privilege-escalation: 13</title></rect>
+<text x="376.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="394" y="434" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT29 – stealth: 10</title></rect>
+<text x="409.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="427" y="434" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT29 – defense-impairment: 3</title></rect>
+<text x="442.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="460" y="434" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT29 – credential-access: 8</title></rect>
+<text x="475.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="493" y="434" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT29 – discovery: 2</title></rect>
+<text x="508.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="526" y="434" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT29 – lateral-movement: 2</title></rect>
+<text x="541.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="434" width="30" height="20" rx="4" fill="#cfe8e6"><title>APT29 – collection: 2</title></rect>
+<text x="574.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="592" y="434" width="30" height="20" rx="4" fill="#9fd3cf"><title>APT29 – command-and-control: 7</title></rect>
+<text x="607.0" y="448" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="625" y="434" width="30" height="20" rx="4" fill="#eef6f6"><title>APT29 – exfiltration: 0</title></rect>
+<rect x="658" y="434" width="30" height="20" rx="4" fill="#eef6f6"><title>APT29 – impact: 0</title></rect>
+<text x="186" y="471" font-size="12" fill="#1b2b2a" text-anchor="end">RansomHub</text>
+<rect x="196" y="457" width="30" height="20" rx="4" fill="#eef6f6"><title>RansomHub – reconnaissance: 0</title></rect>
+<rect x="229" y="457" width="30" height="20" rx="4" fill="#cfe8e6"><title>RansomHub – resource-development: 1</title></rect>
+<text x="244.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="262" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – initial-access: 5</title></rect>
+<text x="277.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="295" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – execution: 6</title></rect>
+<text x="310.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="328" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – persistence: 8</title></rect>
+<text x="343.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="361" y="457" width="30" height="20" rx="4" fill="#cfe8e6"><title>RansomHub – privilege-escalation: 2</title></rect>
+<text x="376.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="394" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – stealth: 12</title></rect>
+<text x="409.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="427" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – defense-impairment: 5</title></rect>
+<text x="442.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="460" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – credential-access: 7</title></rect>
+<text x="475.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="493" y="457" width="30" height="20" rx="4" fill="#66b8b2"><title>RansomHub – discovery: 14</title></rect>
+<text x="508.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">14</text>
+<rect x="526" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – lateral-movement: 6</title></rect>
+<text x="541.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="559" y="457" width="30" height="20" rx="4" fill="#cfe8e6"><title>RansomHub – collection: 1</title></rect>
+<text x="574.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="592" y="457" width="30" height="20" rx="4" fill="#cfe8e6"><title>RansomHub – command-and-control: 3</title></rect>
+<text x="607.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="625" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – exfiltration: 6</title></rect>
+<text x="640.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="658" y="457" width="30" height="20" rx="4" fill="#9fd3cf"><title>RansomHub – impact: 6</title></rect>
+<text x="673.0" y="471" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<text x="186" y="494" font-size="12" fill="#1b2b2a" text-anchor="end">WIZARD SPIDER</text>
+<rect x="196" y="480" width="30" height="20" rx="4" fill="#eef6f6"><title>WIZARD SPIDER – reconnaissance: 0</title></rect>
+<rect x="229" y="480" width="30" height="20" rx="4" fill="#cfe8e6"><title>WIZARD SPIDER – resource-development: 3</title></rect>
+<text x="244.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="262" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – initial-access: 5</title></rect>
+<text x="277.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="295" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – execution: 8</title></rect>
+<text x="310.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="328" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – persistence: 11</title></rect>
+<text x="343.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="361" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – privilege-escalation: 8</title></rect>
+<text x="376.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="394" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – stealth: 9</title></rect>
+<text x="409.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="427" y="480" width="30" height="20" rx="4" fill="#cfe8e6"><title>WIZARD SPIDER – defense-impairment: 4</title></rect>
+<text x="442.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="460" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – credential-access: 7</title></rect>
+<text x="475.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="493" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – discovery: 8</title></rect>
+<text x="508.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="526" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – lateral-movement: 7</title></rect>
+<text x="541.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="559" y="480" width="30" height="20" rx="4" fill="#9fd3cf"><title>WIZARD SPIDER – collection: 5</title></rect>
+<text x="574.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="592" y="480" width="30" height="20" rx="4" fill="#cfe8e6"><title>WIZARD SPIDER – command-and-control: 2</title></rect>
+<text x="607.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="625" y="480" width="30" height="20" rx="4" fill="#cfe8e6"><title>WIZARD SPIDER – exfiltration: 3</title></rect>
+<text x="640.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="658" y="480" width="30" height="20" rx="4" fill="#cfe8e6"><title>WIZARD SPIDER – impact: 2</title></rect>
+<text x="673.0" y="494" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<text x="186" y="517" font-size="12" fill="#1b2b2a" text-anchor="end">UNC1549</text>
+<rect x="196" y="503" width="30" height="20" rx="4" fill="#cfe8e6"><title>UNC1549 – reconnaissance: 2</title></rect>
+<text x="211.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="229" y="503" width="30" height="20" rx="4" fill="#66b8b2"><title>UNC1549 – resource-development: 13</title></rect>
+<text x="244.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="262" y="503" width="30" height="20" rx="4" fill="#9fd3cf"><title>UNC1549 – initial-access: 6</title></rect>
+<text x="277.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="295" y="503" width="30" height="20" rx="4" fill="#9fd3cf"><title>UNC1549 – execution: 10</title></rect>
+<text x="310.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="328" y="503" width="30" height="20" rx="4" fill="#9fd3cf"><title>UNC1549 – persistence: 7</title></rect>
+<text x="343.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="361" y="503" width="30" height="20" rx="4" fill="#9fd3cf"><title>UNC1549 – privilege-escalation: 6</title></rect>
+<text x="376.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="394" y="503" width="30" height="20" rx="4" fill="#66b8b2"><title>UNC1549 – stealth: 13</title></rect>
+<text x="409.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="427" y="503" width="30" height="20" rx="4" fill="#cfe8e6"><title>UNC1549 – defense-impairment: 1</title></rect>
+<text x="442.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="460" y="503" width="30" height="20" rx="4" fill="#9fd3cf"><title>UNC1549 – credential-access: 5</title></rect>
+<text x="475.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="493" y="503" width="30" height="20" rx="4" fill="#9fd3cf"><title>UNC1549 – discovery: 6</title></rect>
+<text x="508.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="526" y="503" width="30" height="20" rx="4" fill="#9fd3cf"><title>UNC1549 – lateral-movement: 5</title></rect>
+<text x="541.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="559" y="503" width="30" height="20" rx="4" fill="#9fd3cf"><title>UNC1549 – collection: 5</title></rect>
+<text x="574.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="592" y="503" width="30" height="20" rx="4" fill="#cfe8e6"><title>UNC1549 – command-and-control: 2</title></rect>
+<text x="607.0" y="517" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="625" y="503" width="30" height="20" rx="4" fill="#eef6f6"><title>UNC1549 – exfiltration: 0</title></rect>
+<rect x="658" y="503" width="30" height="20" rx="4" fill="#eef6f6"><title>UNC1549 – impact: 0</title></rect>
+<text x="186" y="540" font-size="12" fill="#1b2b2a" text-anchor="end">FIN7</text>
+<rect x="196" y="526" width="30" height="20" rx="4" fill="#cfe8e6"><title>FIN7 – reconnaissance: 2</title></rect>
+<text x="211.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="229" y="526" width="30" height="20" rx="4" fill="#9fd3cf"><title>FIN7 – resource-development: 7</title></rect>
+<text x="244.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="262" y="526" width="30" height="20" rx="4" fill="#9fd3cf"><title>FIN7 – initial-access: 7</title></rect>
+<text x="277.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="295" y="526" width="30" height="20" rx="4" fill="#9fd3cf"><title>FIN7 – execution: 12</title></rect>
+<text x="310.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="328" y="526" width="30" height="20" rx="4" fill="#9fd3cf"><title>FIN7 – persistence: 6</title></rect>
+<text x="343.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="361" y="526" width="30" height="20" rx="4" fill="#9fd3cf"><title>FIN7 – privilege-escalation: 6</title></rect>
+<text x="376.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="394" y="526" width="30" height="20" rx="4" fill="#66b8b2"><title>FIN7 – stealth: 13</title></rect>
+<text x="409.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="427" y="526" width="30" height="20" rx="4" fill="#cfe8e6"><title>FIN7 – defense-impairment: 2</title></rect>
+<text x="442.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="460" y="526" width="30" height="20" rx="4" fill="#cfe8e6"><title>FIN7 – credential-access: 1</title></rect>
+<text x="475.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="493" y="526" width="30" height="20" rx="4" fill="#9fd3cf"><title>FIN7 – discovery: 7</title></rect>
+<text x="508.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="526" y="526" width="30" height="20" rx="4" fill="#9fd3cf"><title>FIN7 – lateral-movement: 5</title></rect>
+<text x="541.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="559" y="526" width="30" height="20" rx="4" fill="#cfe8e6"><title>FIN7 – collection: 3</title></rect>
+<text x="574.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="592" y="526" width="30" height="20" rx="4" fill="#9fd3cf"><title>FIN7 – command-and-control: 7</title></rect>
+<text x="607.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="625" y="526" width="30" height="20" rx="4" fill="#cfe8e6"><title>FIN7 – exfiltration: 1</title></rect>
+<text x="640.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="526" width="30" height="20" rx="4" fill="#cfe8e6"><title>FIN7 – impact: 1</title></rect>
+<text x="673.0" y="540" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<text x="186" y="563" font-size="12" fill="#1b2b2a" text-anchor="end">Scattered Spider</text>
+<rect x="196" y="549" width="30" height="20" rx="4" fill="#cfe8e6"><title>Scattered Spider – reconnaissance: 4</title></rect>
+<text x="211.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="229" y="549" width="30" height="20" rx="4" fill="#cfe8e6"><title>Scattered Spider – resource-development: 4</title></rect>
+<text x="244.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="262" y="549" width="30" height="20" rx="4" fill="#cfe8e6"><title>Scattered Spider – initial-access: 3</title></rect>
+<text x="277.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="295" y="549" width="30" height="20" rx="4" fill="#cfe8e6"><title>Scattered Spider – execution: 3</title></rect>
+<text x="310.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="328" y="549" width="30" height="20" rx="4" fill="#9fd3cf"><title>Scattered Spider – persistence: 9</title></rect>
+<text x="343.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="361" y="549" width="30" height="20" rx="4" fill="#9fd3cf"><title>Scattered Spider – privilege-escalation: 7</title></rect>
+<text x="376.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="394" y="549" width="30" height="20" rx="4" fill="#9fd3cf"><title>Scattered Spider – stealth: 6</title></rect>
+<text x="409.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="427" y="549" width="30" height="20" rx="4" fill="#9fd3cf"><title>Scattered Spider – defense-impairment: 6</title></rect>
+<text x="442.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="460" y="549" width="30" height="20" rx="4" fill="#9fd3cf"><title>Scattered Spider – credential-access: 8</title></rect>
+<text x="475.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="493" y="549" width="30" height="20" rx="4" fill="#9fd3cf"><title>Scattered Spider – discovery: 11</title></rect>
+<text x="508.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="526" y="549" width="30" height="20" rx="4" fill="#cfe8e6"><title>Scattered Spider – lateral-movement: 3</title></rect>
+<text x="541.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="559" y="549" width="30" height="20" rx="4" fill="#9fd3cf"><title>Scattered Spider – collection: 6</title></rect>
+<text x="574.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="592" y="549" width="30" height="20" rx="4" fill="#cfe8e6"><title>Scattered Spider – command-and-control: 4</title></rect>
+<text x="607.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="625" y="549" width="30" height="20" rx="4" fill="#cfe8e6"><title>Scattered Spider – exfiltration: 2</title></rect>
+<text x="640.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="658" y="549" width="30" height="20" rx="4" fill="#cfe8e6"><title>Scattered Spider – impact: 3</title></rect>
+<text x="673.0" y="563" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<text x="186" y="586" font-size="12" fill="#1b2b2a" text-anchor="end">Turla</text>
+<rect x="196" y="572" width="30" height="20" rx="4" fill="#eef6f6"><title>Turla – reconnaissance: 0</title></rect>
+<rect x="229" y="572" width="30" height="20" rx="4" fill="#9fd3cf"><title>Turla – resource-development: 7</title></rect>
+<text x="244.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="262" y="572" width="30" height="20" rx="4" fill="#cfe8e6"><title>Turla – initial-access: 3</title></rect>
+<text x="277.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="295" y="572" width="30" height="20" rx="4" fill="#9fd3cf"><title>Turla – execution: 7</title></rect>
+<text x="310.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="328" y="572" width="30" height="20" rx="4" fill="#9fd3cf"><title>Turla – persistence: 6</title></rect>
+<text x="343.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="361" y="572" width="30" height="20" rx="4" fill="#9fd3cf"><title>Turla – privilege-escalation: 9</title></rect>
+<text x="376.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="394" y="572" width="30" height="20" rx="4" fill="#9fd3cf"><title>Turla – stealth: 10</title></rect>
+<text x="409.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="427" y="572" width="30" height="20" rx="4" fill="#cfe8e6"><title>Turla – defense-impairment: 3</title></rect>
+<text x="442.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="460" y="572" width="30" height="20" rx="4" fill="#cfe8e6"><title>Turla – credential-access: 2</title></rect>
+<text x="475.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="493" y="572" width="30" height="20" rx="4" fill="#66b8b2"><title>Turla – discovery: 18</title></rect>
+<text x="508.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">18</text>
+<rect x="526" y="572" width="30" height="20" rx="4" fill="#cfe8e6"><title>Turla – lateral-movement: 2</title></rect>
+<text x="541.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="572" width="30" height="20" rx="4" fill="#cfe8e6"><title>Turla – collection: 4</title></rect>
+<text x="574.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="592" y="572" width="30" height="20" rx="4" fill="#9fd3cf"><title>Turla – command-and-control: 7</title></rect>
+<text x="607.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="625" y="572" width="30" height="20" rx="4" fill="#cfe8e6"><title>Turla – exfiltration: 1</title></rect>
+<text x="640.0" y="586" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="572" width="30" height="20" rx="4" fill="#eef6f6"><title>Turla – impact: 0</title></rect>
+<text x="186" y="609" font-size="12" fill="#1b2b2a" text-anchor="end">medusa</text>
+<rect x="196" y="595" width="30" height="20" rx="4" fill="#eef6f6"><title>medusa – reconnaissance: 0</title></rect>
+<rect x="229" y="595" width="30" height="20" rx="4" fill="#9fd3cf"><title>medusa – resource-development: 6</title></rect>
+<text x="244.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="262" y="595" width="30" height="20" rx="4" fill="#cfe8e6"><title>medusa – initial-access: 4</title></rect>
+<text x="277.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="295" y="595" width="30" height="20" rx="4" fill="#9fd3cf"><title>medusa – execution: 9</title></rect>
+<text x="310.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="328" y="595" width="30" height="20" rx="4" fill="#cfe8e6"><title>medusa – persistence: 4</title></rect>
+<text x="343.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="361" y="595" width="30" height="20" rx="4" fill="#cfe8e6"><title>medusa – privilege-escalation: 3</title></rect>
+<text x="376.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="394" y="595" width="30" height="20" rx="4" fill="#9fd3cf"><title>medusa – stealth: 11</title></rect>
+<text x="409.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="427" y="595" width="30" height="20" rx="4" fill="#9fd3cf"><title>medusa – defense-impairment: 6</title></rect>
+<text x="442.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="460" y="595" width="30" height="20" rx="4" fill="#cfe8e6"><title>medusa – credential-access: 4</title></rect>
+<text x="475.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="493" y="595" width="30" height="20" rx="4" fill="#66b8b2"><title>medusa – discovery: 13</title></rect>
+<text x="508.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="526" y="595" width="30" height="20" rx="4" fill="#cfe8e6"><title>medusa – lateral-movement: 4</title></rect>
+<text x="541.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="559" y="595" width="30" height="20" rx="4" fill="#eef6f6"><title>medusa – collection: 0</title></rect>
+<rect x="592" y="595" width="30" height="20" rx="4" fill="#9fd3cf"><title>medusa – command-and-control: 5</title></rect>
+<text x="607.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="625" y="595" width="30" height="20" rx="4" fill="#cfe8e6"><title>medusa – exfiltration: 4</title></rect>
+<text x="640.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="658" y="595" width="30" height="20" rx="4" fill="#9fd3cf"><title>medusa – impact: 5</title></rect>
+<text x="673.0" y="609" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<text x="186" y="632" font-size="12" fill="#1b2b2a" text-anchor="end">Earth Lusca</text>
+<rect x="196" y="618" width="30" height="20" rx="4" fill="#cfe8e6"><title>Earth Lusca – reconnaissance: 1</title></rect>
+<text x="211.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="229" y="618" width="30" height="20" rx="4" fill="#9fd3cf"><title>Earth Lusca – resource-development: 8</title></rect>
+<text x="244.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">8</text>
+<rect x="262" y="618" width="30" height="20" rx="4" fill="#cfe8e6"><title>Earth Lusca – initial-access: 4</title></rect>
+<text x="277.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="295" y="618" width="30" height="20" rx="4" fill="#9fd3cf"><title>Earth Lusca – execution: 12</title></rect>
+<text x="310.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="328" y="618" width="30" height="20" rx="4" fill="#9fd3cf"><title>Earth Lusca – persistence: 6</title></rect>
+<text x="343.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="361" y="618" width="30" height="20" rx="4" fill="#9fd3cf"><title>Earth Lusca – privilege-escalation: 6</title></rect>
+<text x="376.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="394" y="618" width="30" height="20" rx="4" fill="#66b8b2"><title>Earth Lusca – stealth: 13</title></rect>
+<text x="409.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">13</text>
+<rect x="427" y="618" width="30" height="20" rx="4" fill="#cfe8e6"><title>Earth Lusca – defense-impairment: 3</title></rect>
+<text x="442.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="460" y="618" width="30" height="20" rx="4" fill="#cfe8e6"><title>Earth Lusca – credential-access: 2</title></rect>
+<text x="475.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="493" y="618" width="30" height="20" rx="4" fill="#9fd3cf"><title>Earth Lusca – discovery: 11</title></rect>
+<text x="508.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">11</text>
+<rect x="526" y="618" width="30" height="20" rx="4" fill="#9fd3cf"><title>Earth Lusca – lateral-movement: 6</title></rect>
+<text x="541.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="559" y="618" width="30" height="20" rx="4" fill="#cfe8e6"><title>Earth Lusca – collection: 2</title></rect>
+<text x="574.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="592" y="618" width="30" height="20" rx="4" fill="#cfe8e6"><title>Earth Lusca – command-and-control: 2</title></rect>
+<text x="607.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="625" y="618" width="30" height="20" rx="4" fill="#cfe8e6"><title>Earth Lusca – exfiltration: 1</title></rect>
+<text x="640.0" y="632" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="618" width="30" height="20" rx="4" fill="#eef6f6"><title>Earth Lusca – impact: 0</title></rect>
+<text x="186" y="655" font-size="12" fill="#1b2b2a" text-anchor="end">Gamaredon Group</text>
+<rect x="196" y="641" width="30" height="20" rx="4" fill="#eef6f6"><title>Gamaredon Group – reconnaissance: 0</title></rect>
+<rect x="229" y="641" width="30" height="20" rx="4" fill="#9fd3cf"><title>Gamaredon Group – resource-development: 6</title></rect>
+<text x="244.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="262" y="641" width="30" height="20" rx="4" fill="#cfe8e6"><title>Gamaredon Group – initial-access: 2</title></rect>
+<text x="277.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="295" y="641" width="30" height="20" rx="4" fill="#9fd3cf"><title>Gamaredon Group – execution: 9</title></rect>
+<text x="310.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="328" y="641" width="30" height="20" rx="4" fill="#cfe8e6"><title>Gamaredon Group – persistence: 4</title></rect>
+<text x="343.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="361" y="641" width="30" height="20" rx="4" fill="#cfe8e6"><title>Gamaredon Group – privilege-escalation: 3</title></rect>
+<text x="376.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="394" y="641" width="30" height="20" rx="4" fill="#66b8b2"><title>Gamaredon Group – stealth: 17</title></rect>
+<text x="409.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">17</text>
+<rect x="427" y="641" width="30" height="20" rx="4" fill="#cfe8e6"><title>Gamaredon Group – defense-impairment: 2</title></rect>
+<text x="442.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="460" y="641" width="30" height="20" rx="4" fill="#eef6f6"><title>Gamaredon Group – credential-access: 0</title></rect>
+<rect x="493" y="641" width="30" height="20" rx="4" fill="#9fd3cf"><title>Gamaredon Group – discovery: 9</title></rect>
+<text x="508.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="526" y="641" width="30" height="20" rx="4" fill="#cfe8e6"><title>Gamaredon Group – lateral-movement: 4</title></rect>
+<text x="541.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="559" y="641" width="30" height="20" rx="4" fill="#9fd3cf"><title>Gamaredon Group – collection: 5</title></rect>
+<text x="574.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="592" y="641" width="30" height="20" rx="4" fill="#9fd3cf"><title>Gamaredon Group – command-and-control: 12</title></rect>
+<text x="607.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">12</text>
+<rect x="625" y="641" width="30" height="20" rx="4" fill="#cfe8e6"><title>Gamaredon Group – exfiltration: 2</title></rect>
+<text x="640.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="658" y="641" width="30" height="20" rx="4" fill="#cfe8e6"><title>Gamaredon Group – impact: 2</title></rect>
+<text x="673.0" y="655" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<text x="186" y="678" font-size="12" fill="#1b2b2a" text-anchor="end">Handala</text>
+<rect x="196" y="664" width="30" height="20" rx="4" fill="#cfe8e6"><title>Handala – reconnaissance: 2</title></rect>
+<text x="211.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="229" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – resource-development: 9</title></rect>
+<text x="244.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="262" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – initial-access: 7</title></rect>
+<text x="277.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="295" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – execution: 6</title></rect>
+<text x="310.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="328" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – persistence: 6</title></rect>
+<text x="343.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="361" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – privilege-escalation: 6</title></rect>
+<text x="376.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="394" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – stealth: 9</title></rect>
+<text x="409.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="427" y="664" width="30" height="20" rx="4" fill="#cfe8e6"><title>Handala – defense-impairment: 2</title></rect>
+<text x="442.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="460" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – credential-access: 5</title></rect>
+<text x="475.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="493" y="664" width="30" height="20" rx="4" fill="#cfe8e6"><title>Handala – discovery: 2</title></rect>
+<text x="508.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="526" y="664" width="30" height="20" rx="4" fill="#cfe8e6"><title>Handala – lateral-movement: 2</title></rect>
+<text x="541.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – collection: 9</title></rect>
+<text x="574.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="592" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – command-and-control: 5</title></rect>
+<text x="607.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="625" y="664" width="30" height="20" rx="4" fill="#cfe8e6"><title>Handala – exfiltration: 1</title></rect>
+<text x="640.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="664" width="30" height="20" rx="4" fill="#9fd3cf"><title>Handala – impact: 6</title></rect>
+<text x="673.0" y="678" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<text x="186" y="701" font-size="12" fill="#1b2b2a" text-anchor="end">Void Manticore</text>
+<rect x="196" y="687" width="30" height="20" rx="4" fill="#cfe8e6"><title>Void Manticore – reconnaissance: 2</title></rect>
+<text x="211.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="229" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – resource-development: 9</title></rect>
+<text x="244.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="262" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – initial-access: 7</title></rect>
+<text x="277.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">7</text>
+<rect x="295" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – execution: 6</title></rect>
+<text x="310.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="328" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – persistence: 6</title></rect>
+<text x="343.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="361" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – privilege-escalation: 6</title></rect>
+<text x="376.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="394" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – stealth: 9</title></rect>
+<text x="409.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="427" y="687" width="30" height="20" rx="4" fill="#cfe8e6"><title>Void Manticore – defense-impairment: 2</title></rect>
+<text x="442.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="460" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – credential-access: 5</title></rect>
+<text x="475.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="493" y="687" width="30" height="20" rx="4" fill="#cfe8e6"><title>Void Manticore – discovery: 2</title></rect>
+<text x="508.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="526" y="687" width="30" height="20" rx="4" fill="#cfe8e6"><title>Void Manticore – lateral-movement: 2</title></rect>
+<text x="541.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – collection: 9</title></rect>
+<text x="574.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="592" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – command-and-control: 5</title></rect>
+<text x="607.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">5</text>
+<rect x="625" y="687" width="30" height="20" rx="4" fill="#cfe8e6"><title>Void Manticore – exfiltration: 1</title></rect>
+<text x="640.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="658" y="687" width="30" height="20" rx="4" fill="#9fd3cf"><title>Void Manticore – impact: 6</title></rect>
+<text x="673.0" y="701" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<text x="186" y="724" font-size="12" fill="#1b2b2a" text-anchor="end">MuddyWater</text>
+<rect x="196" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – reconnaissance: 1</title></rect>
+<text x="211.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="229" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – resource-development: 4</title></rect>
+<text x="244.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="262" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – initial-access: 4</title></rect>
+<text x="277.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">4</text>
+<rect x="295" y="710" width="30" height="20" rx="4" fill="#66b8b2"><title>MuddyWater – execution: 14</title></rect>
+<text x="310.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">14</text>
+<rect x="328" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – persistence: 3</title></rect>
+<text x="343.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="361" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – privilege-escalation: 3</title></rect>
+<text x="376.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="394" y="710" width="30" height="20" rx="4" fill="#9fd3cf"><title>MuddyWater – stealth: 10</title></rect>
+<text x="409.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="427" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – defense-impairment: 1</title></rect>
+<text x="442.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">1</text>
+<rect x="460" y="710" width="30" height="20" rx="4" fill="#9fd3cf"><title>MuddyWater – credential-access: 6</title></rect>
+<text x="475.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">6</text>
+<rect x="493" y="710" width="30" height="20" rx="4" fill="#9fd3cf"><title>MuddyWater – discovery: 9</title></rect>
+<text x="508.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">9</text>
+<rect x="526" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – lateral-movement: 2</title></rect>
+<text x="541.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="559" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – collection: 3</title></rect>
+<text x="574.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">3</text>
+<rect x="592" y="710" width="30" height="20" rx="4" fill="#9fd3cf"><title>MuddyWater – command-and-control: 10</title></rect>
+<text x="607.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">10</text>
+<rect x="625" y="710" width="30" height="20" rx="4" fill="#cfe8e6"><title>MuddyWater – exfiltration: 2</title></rect>
+<text x="640.0" y="724" font-size="10" fill="#1b2b2a" text-anchor="middle">2</text>
+<rect x="658" y="710" width="30" height="20" rx="4" fill="#eef6f6"><title>MuddyWater – impact: 0</title></rect>
+<text x="24" y="769" font-size="11" fill="#5b6b6a">less</text>
+<rect x="64" y="757" width="20" height="14" rx="3" fill="#eef6f6"/>
+<rect x="86" y="757" width="20" height="14" rx="3" fill="#cfe8e6"/>
+<rect x="108" y="757" width="20" height="14" rx="3" fill="#9fd3cf"/>
+<rect x="130" y="757" width="20" height="14" rx="3" fill="#66b8b2"/>
+<rect x="152" y="757" width="20" height="14" rx="3" fill="#2f9690"/>
+<rect x="174" y="757" width="20" height="14" rx="3" fill="#0f6e69"/>
+<rect x="196" y="757" width="20" height="14" rx="3" fill="#0a4f4b"/>
+<text x="224" y="769" font-size="11" fill="#5b6b6a">more (max 42)</text>
+</svg>

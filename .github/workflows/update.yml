@@ -1,0 +1,49 @@
+name: update
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - generate_takc.py
+      - render.py
+      - .github/workflows/update.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Build the index
+        run: python3 generate_takc.py --root .
+
+      - name: Validate the JSON
+        run: |
+          python3 -c "import json; json.load(open('takc.json')); json.load(open('takc.stats.json'))"
+
+      - name: Commit when the index changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add takc.json takc.stats.json README.md assets
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git commit -m "Update threat actor kill chains - $(date -u +%Y-%m-%d)"
+          git push

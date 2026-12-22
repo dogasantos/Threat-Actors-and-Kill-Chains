@@ -1,0 +1,187 @@
+{
+  "generated_at": "2026-12-22T19:45:02Z",
+  "actors": 227,
+  "ransomware_actors": 69,
+  "by_source": {
+    "ransomware.live": 69,
+    "attack": 168
+  },
+  "both_sources": 10,
+  "tactics": [
+    {
+      "slug": "reconnaissance",
+      "actors": 53,
+      "techniques": 36
+    },
+    {
+      "slug": "resource-development",
+      "actors": 124,
+      "techniques": 45
+    },
+    {
+      "slug": "initial-access",
+      "actors": 182,
+      "techniques": 26
+    },
+    {
+      "slug": "execution",
+      "actors": 191,
+      "techniques": 49
+    },
+    {
+      "slug": "persistence",
+      "actors": 155,
+      "techniques": 70
+    },
+    {
+      "slug": "privilege-escalation",
+      "actors": 149,
+      "techniques": 66
+    },
+    {
+      "slug": "stealth",
+      "actors": 193,
+      "techniques": 103
+    },
+    {
+      "slug": "defense-impairment",
+      "actors": 119,
+      "techniques": 34
+    },
+    {
+      "slug": "credential-access",
+      "actors": 127,
+      "techniques": 55
+    },
+    {
+      "slug": "discovery",
+      "actors": 157,
+      "techniques": 49
+    },
+    {
+      "slug": "lateral-movement",
+      "actors": 114,
+      "techniques": 23
+    },
+    {
+      "slug": "collection",
+      "actors": 121,
+      "techniques": 38
+    },
+    {
+      "slug": "command-and-control",
+      "actors": 162,
+      "techniques": 42
+    },
+    {
+      "slug": "exfiltration",
+      "actors": 95,
+      "techniques": 16
+    },
+    {
+      "slug": "impact",
+      "actors": 93,
+      "techniques": 21
+    }
+  ],
+  "top_techniques": [
+    [
+      "T1078",
+      234
+    ],
+    [
+      "T1053.005",
+      168
+    ],
+    [
+      "T1547.001",
+      133
+    ],
+    [
+      "T1059.001",
+      110
+    ],
+    [
+      "T1078.002",
+      97
+    ],
+    [
+      "T1204.002",
+      96
+    ],
+    [
+      "T1105",
+      92
+    ],
+    [
+      "T1566.001",
+      91
+    ],
+    [
+      "T1059.003",
+      88
+    ],
+    [
+      "T1082",
+      85
+    ],
+    [
+      "T1588.002",
+      85
+    ],
+    [
+      "T1071.001",
+      80
+    ],
+    [
+      "T1083",
+      79
+    ],
+    [
+      "T1486",
+      74
+    ],
+    [
+      "T1190",
+      73
+    ]
+  ],
+  "distinct_techniques": 541,
+  "kev": {
+    "total": 1863,
+    "catalog_version": "2026.12.22",
+    "per_year": {
+      "2021": 311,
+      "2022": 555,
+      "2023": 187,
+      "2024": 186,
+      "2025": 245,
+      "2026": 379
+    },
+    "per_year_ransomware": {
+      "2021": 84,
+      "2022": 132,
+      "2023": 44,
+      "2024": 44,
+      "2025": 32,
+      "2026": 30
+    }
+  },
+  "tactic_order": [
+    "reconnaissance",
+    "resource-development",
+    "initial-access",
+    "execution",
+    "persistence",
+    "privilege-escalation",
+    "stealth",
+    "defense-impairment",
+    "credential-access",
+    "discovery",
+    "lateral-movement",
+    "collection",
+    "command-and-control",
+    "exfiltration",
+    "impact"
+  ]
+}

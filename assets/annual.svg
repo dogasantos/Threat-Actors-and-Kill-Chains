@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="346" viewBox="0 0 506 346" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="506" height="346" rx="14" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#1b2b2a">CISA KEV: vulnerabilities added per year</text>
+<text x="24" y="52" font-size="12" fill="#5b6b6a">The amber band marks those flagged as used in ransomware campaigns.</text>
+<line x1="54" y1="290.0" x2="486" y2="290.0" stroke="#d7e2e1" stroke-width="1"/>
+<text x="46" y="294.0" font-size="10" fill="#5b6b6a" text-anchor="end">0</text>
+<line x1="54" y1="180.0" x2="486" y2="180.0" stroke="#d7e2e1" stroke-width="1"/>
+<text x="46" y="184.0" font-size="10" fill="#5b6b6a" text-anchor="end">278</text>
+<line x1="54" y1="70.0" x2="486" y2="70.0" stroke="#d7e2e1" stroke-width="1"/>
+<text x="46" y="74.0" font-size="10" fill="#5b6b6a" text-anchor="end">555</text>
+<rect x="67.0" y="166.7" width="46" height="123.3" rx="4" fill="#0f6e69"><title>2021: 311 added</title></rect>
+<rect x="67.0" y="256.7" width="46" height="33.3" rx="4" fill="#d98c2b"><title>2021: 84 ransomware-linked</title></rect>
+<text x="90.0" y="160.7" font-size="11" fill="#1b2b2a" text-anchor="middle" font-weight="600">311</text>
+<text x="90.0" y="308.0" font-size="11" fill="#5b6b6a" text-anchor="middle">2021</text>
+<rect x="139.0" y="70.0" width="46" height="220.0" rx="4" fill="#0f6e69"><title>2022: 555 added</title></rect>
+<rect x="139.0" y="237.7" width="46" height="52.3" rx="4" fill="#d98c2b"><title>2022: 132 ransomware-linked</title></rect>
+<text x="162.0" y="64.0" font-size="11" fill="#1b2b2a" text-anchor="middle" font-weight="600">555</text>
+<text x="162.0" y="308.0" font-size="11" fill="#5b6b6a" text-anchor="middle">2022</text>
+<rect x="211.0" y="215.9" width="46" height="74.1" rx="4" fill="#0f6e69"><title>2023: 187 added</title></rect>
+<rect x="211.0" y="272.6" width="46" height="17.4" rx="4" fill="#d98c2b"><title>2023: 44 ransomware-linked</title></rect>
+<text x="234.0" y="209.9" font-size="11" fill="#1b2b2a" text-anchor="middle" font-weight="600">187</text>
+<text x="234.0" y="308.0" font-size="11" fill="#5b6b6a" text-anchor="middle">2023</text>
+<rect x="283.0" y="216.3" width="46" height="73.7" rx="4" fill="#0f6e69"><title>2024: 186 added</title></rect>
+<rect x="283.0" y="272.6" width="46" height="17.4" rx="4" fill="#d98c2b"><title>2024: 44 ransomware-linked</title></rect>
+<text x="306.0" y="210.3" font-size="11" fill="#1b2b2a" text-anchor="middle" font-weight="600">186</text>
+<text x="306.0" y="308.0" font-size="11" fill="#5b6b6a" text-anchor="middle">2024</text>
+<rect x="355.0" y="192.9" width="46" height="97.1" rx="4" fill="#0f6e69"><title>2025: 245 added</title></rect>
+<rect x="355.0" y="277.3" width="46" height="12.7" rx="4" fill="#d98c2b"><title>2025: 32 ransomware-linked</title></rect>
+<text x="378.0" y="186.9" font-size="11" fill="#1b2b2a" text-anchor="middle" font-weight="600">245</text>
+<text x="378.0" y="308.0" font-size="11" fill="#5b6b6a" text-anchor="middle">2025</text>
+<rect x="427.0" y="139.8" width="46" height="150.2" rx="4" fill="#0f6e69"><title>2026: 379 added</title></rect>
+<rect x="427.0" y="278.1" width="46" height="11.9" rx="4" fill="#d98c2b"><title>2026: 30 ransomware-linked</title></rect>
+<text x="450.0" y="133.8" font-size="11" fill="#1b2b2a" text-anchor="middle" font-weight="600">379</text>
+<text x="450.0" y="308.0" font-size="11" fill="#5b6b6a" text-anchor="middle">2026</text>
+<rect x="54" y="322" width="12" height="12" rx="2" fill="#0f6e69"/>
+<text x="72" y="332" font-size="11" fill="#5b6b6a">added</text>
+<rect x="132" y="322" width="12" height="12" rx="2" fill="#d98c2b"/>
+<text x="150" y="332" font-size="11" fill="#5b6b6a">ransomware-linked</text>
+</svg>
