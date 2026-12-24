@@ -3108,6 +3108,27 @@
     "attack-id": "G0052"
   },
   {
+    "threat-actor": "Cyber Av3ngers",
+    "aliases": [
+      "CyberAv3ngers",
+      "HYDRO KITTEN",
+      "Soldiers of Solomon",
+      "Storm-0784",
+      "TGR-STA-1128",
+      "UNC5691"
+    ],
+    "sources": [
+      "attack"
+    ],
+    "ransomware": false,
+    "killchain": {
+      "impact": [
+        "T1491"
+      ]
+    },
+    "attack-id": "G1027"
+  },
+  {
     "threat-actor": "D1R",
     "aliases": [],
     "sources": [
@@ -10986,6 +11007,80 @@
         "T1490"
       ]
     }
+  },
+  {
+    "threat-actor": "Vapor Panda",
+    "aliases": [
+      "VAPOR PANDA"
+    ],
+    "sources": [
+      "attack"
+    ],
+    "ransomware": false,
+    "killchain": {
+      "reconnaissance": [
+        "T1589.001",
+        "T1592",
+        "T1598"
+      ],
+      "resource-development": [
+        "T1587.001",
+        "T1588.006",
+        "T1588.007",
+        "T1608",
+        "T1608.001"
+      ],
+      "initial-access": [
+        "T1078",
+        "T1190",
+        "T1566.002"
+      ],
+      "execution": [
+        "T1609",
+        "T1699"
+      ],
+      "persistence": [
+        "T1078",
+        "T1098",
+        "T1505.003"
+      ],
+      "privilege-escalation": [
+        "T1078",
+        "T1098"
+      ],
+      "stealth": [
+        "T1036.005",
+        "T1078"
+      ],
+      "credential-access": [
+        "T1003",
+        "T1110.003",
+        "T1212",
+        "T1552.001",
+        "T1552.004",
+        "T1552.005",
+        "T1555",
+        "T1558.001"
+      ],
+      "discovery": [
+        "T1046",
+        "T1057",
+        "T1083",
+        "T1518.001"
+      ],
+      "lateral-movement": [
+        "T1210",
+        "T1550.001"
+      ],
+      "collection": [
+        "T1114"
+      ],
+      "command-and-control": [
+        "T1105",
+        "T1572"
+      ]
+    },
+    "attack-id": "G1060"
   },
   {
     "threat-actor": "Velvet Ant",

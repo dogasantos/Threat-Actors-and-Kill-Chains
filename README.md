@@ -7,12 +7,12 @@ machine-readable file, `takc.json`, rebuilt every day from public sources.
 ![Techniques per tactic for the broadest actors](assets/matrix.svg)
 
 <!-- stats:start -->
-**227 actors** · **541 distinct techniques** ·
-168 from MITRE ATT&CK ·
+**229 actors** · **542 distinct techniques** ·
+170 from MITRE ATT&CK ·
 69 from ransomware.live ·
 10 in both · 69 ransomware crews
 
-<sub>Data last rebuilt on 2026-12-23.</sub>
+<sub>Data last rebuilt on 2026-12-24.</sub>
 <!-- stats:end -->
 
 ## What is in the file
@@ -77,21 +77,21 @@ Evasion to **Stealth** (`stealth`) and split out **Defense Impairment**
 <!-- tactics:start -->
 | Tactic | Actors | Techniques |
 |---|---:|---:|
-| `reconnaissance` | 53 | 36 |
-| `resource-development` | 124 | 45 |
-| `initial-access` | 182 | 26 |
-| `execution` | 191 | 49 |
-| `persistence` | 155 | 70 |
-| `privilege-escalation` | 149 | 66 |
-| `stealth` | 193 | 103 |
+| `reconnaissance` | 54 | 36 |
+| `resource-development` | 125 | 45 |
+| `initial-access` | 183 | 26 |
+| `execution` | 192 | 50 |
+| `persistence` | 156 | 70 |
+| `privilege-escalation` | 150 | 66 |
+| `stealth` | 194 | 103 |
 | `defense-impairment` | 119 | 34 |
-| `credential-access` | 127 | 55 |
-| `discovery` | 157 | 49 |
-| `lateral-movement` | 114 | 23 |
-| `collection` | 121 | 38 |
-| `command-and-control` | 162 | 42 |
+| `credential-access` | 128 | 55 |
+| `discovery` | 158 | 49 |
+| `lateral-movement` | 115 | 23 |
+| `collection` | 122 | 38 |
+| `command-and-control` | 163 | 42 |
 | `exfiltration` | 95 | 16 |
-| `impact` | 93 | 21 |
+| `impact` | 94 | 21 |
 <!-- tactics:end -->
 
 ## Most attributed techniques
@@ -99,18 +99,18 @@ Evasion to **Stealth** (`stealth`) and split out **Defense Impairment**
 <!-- toptech:start -->
 | Technique | Actors |
 |---|---:|
-| `T1078` Valid Accounts | 234 |
+| `T1078` Valid Accounts | 238 |
 | `T1053.005` Scheduled Task | 168 |
 | `T1547.001` Registry Run Keys / Startup Folder | 133 |
 | `T1059.001` PowerShell | 110 |
 | `T1078.002` Domain Accounts | 97 |
 | `T1204.002` Malicious File | 96 |
-| `T1105` Ingress Tool Transfer | 92 |
+| `T1105` Ingress Tool Transfer | 93 |
 | `T1566.001` Spearphishing Attachment | 91 |
 | `T1059.003` Windows Command Shell | 88 |
 | `T1082` System Information Discovery | 85 |
 | `T1588.002` Tool | 85 |
-| `T1071.001` Web Protocols | 80 |
+| `T1083` File and Directory Discovery | 80 |
 <!-- toptech:end -->
 
 ## Annual exploitation (CISA KEV)
@@ -129,10 +129,10 @@ flagged as used in ransomware campaigns.
 | 2023 | 187 | 44 |
 | 2024 | 186 | 44 |
 | 2025 | 245 | 32 |
-| 2026 | 379 | 30 |
+| 2026 | 383 | 30 |
 <!-- years:end -->
 
-<sub>KEV catalogue version 2026.12.22, 1,863 entries.</sub>
+<sub>KEV catalogue version 2026.12.23, 1,867 entries.</sub>
 
 ## Sources
 
