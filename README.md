@@ -12,7 +12,7 @@ machine-readable file, `takc.json`, rebuilt every day from public sources.
 69 from ransomware.live ·
 10 in both · 69 ransomware crews
 
-<sub>Data last rebuilt on 2026-12-28.</sub>
+<sub>Data last rebuilt on 2026-12-29.</sub>
 <!-- stats:end -->
 
 ## What is in the file
@@ -129,10 +129,10 @@ flagged as used in ransomware campaigns.
 | 2023 | 187 | 44 |
 | 2024 | 186 | 44 |
 | 2025 | 245 | 32 |
-| 2026 | 383 | 30 |
+| 2026 | 386 | 30 |
 <!-- years:end -->
 
-<sub>KEV catalogue version 2026.12.23, 1,867 entries.</sub>
+<sub>KEV catalogue version 2026.12.28, 1,870 entries.</sub>
 
 ## Sources
 
