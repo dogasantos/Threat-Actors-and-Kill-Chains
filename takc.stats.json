@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:08:32Z",
+  "generated_at": "2026-12-30T09:00:01Z",
   "actors": 229,
   "ransomware_actors": 69,
   "by_source": {
@@ -148,15 +148,15 @@
   ],
   "distinct_techniques": 542,
   "kev": {
-    "total": 1870,
-    "catalog_version": "2026.12.28",
+    "total": 1874,
+    "catalog_version": "2026.12.29",
     "per_year": {
       "2021": 311,
       "2022": 555,
       "2023": 187,
       "2024": 186,
       "2025": 245,
-      "2026": 386
+      "2026": 390
     },
     "per_year_ransomware": {
       "2021": 84,
