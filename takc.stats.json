@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T09:00:01Z",
-  "actors": 229,
-  "ransomware_actors": 69,
+  "generated_at": "2026-12-31T08:58:31Z",
+  "actors": 230,
+  "ransomware_actors": 70,
   "by_source": {
-    "ransomware.live": 69,
+    "ransomware.live": 70,
     "attack": 170
   },
   "both_sources": 10,
@@ -20,78 +20,78 @@
     },
     {
       "slug": "initial-access",
-      "actors": 183,
+      "actors": 184,
       "techniques": 26
     },
     {
       "slug": "execution",
-      "actors": 192,
+      "actors": 193,
       "techniques": 50
     },
     {
       "slug": "persistence",
-      "actors": 156,
+      "actors": 157,
       "techniques": 70
     },
     {
       "slug": "privilege-escalation",
-      "actors": 150,
+      "actors": 151,
       "techniques": 66
     },
     {
       "slug": "stealth",
-      "actors": 194,
+      "actors": 195,
       "techniques": 103
     },
     {
       "slug": "defense-impairment",
-      "actors": 119,
+      "actors": 120,
       "techniques": 34
     },
     {
       "slug": "credential-access",
-      "actors": 128,
+      "actors": 129,
       "techniques": 55
     },
     {
       "slug": "discovery",
-      "actors": 158,
+      "actors": 159,
       "techniques": 49
     },
     {
       "slug": "lateral-movement",
-      "actors": 115,
+      "actors": 116,
       "techniques": 23
     },
     {
       "slug": "collection",
-      "actors": 122,
+      "actors": 123,
       "techniques": 38
     },
     {
       "slug": "command-and-control",
-      "actors": 163,
+      "actors": 164,
       "techniques": 42
     },
     {
       "slug": "exfiltration",
-      "actors": 95,
+      "actors": 96,
       "techniques": 16
     },
     {
       "slug": "impact",
-      "actors": 94,
+      "actors": 95,
       "techniques": 21
     }
   ],
   "top_techniques": [
     [
       "T1078",
-      238
+      239
     ],
     [
       "T1053.005",
-      168
+      169
     ],
     [
       "T1547.001",
@@ -99,19 +99,19 @@
     ],
     [
       "T1059.001",
-      110
+      111
+    ],
+    [
+      "T1204.002",
+      97
     ],
     [
       "T1078.002",
       97
     ],
     [
-      "T1204.002",
-      96
-    ],
-    [
       "T1105",
-      93
+      94
     ],
     [
       "T1566.001",
@@ -119,11 +119,11 @@
     ],
     [
       "T1059.003",
-      88
+      89
     ],
     [
       "T1082",
-      85
+      86
     ],
     [
       "T1588.002",
@@ -131,15 +131,15 @@
     ],
     [
       "T1083",
-      80
+      81
     ],
     [
       "T1071.001",
-      80
+      81
     ],
     [
       "T1486",
-      74
+      75
     ],
     [
       "T1190",
@@ -148,15 +148,15 @@
   ],
   "distinct_techniques": 542,
   "kev": {
-    "total": 1874,
-    "catalog_version": "2026.12.29",
+    "total": 1882,
+    "catalog_version": "2026.12.30",
     "per_year": {
       "2021": 311,
       "2022": 555,
       "2023": 187,
       "2024": 186,
       "2025": 245,
-      "2026": 390
+      "2026": 398
     },
     "per_year_ransomware": {
       "2021": 84,
