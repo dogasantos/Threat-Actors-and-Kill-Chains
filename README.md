@@ -12,7 +12,7 @@ machine-readable file, `takc.json`, rebuilt every day from public sources.
 70 from ransomware.live ·
 10 in both · 70 ransomware crews
 
-<sub>Data last rebuilt on 2027-01-01.</sub>
+<sub>Data last rebuilt on 2027-01-02.</sub>
 <!-- stats:end -->
 
 ## What is in the file
